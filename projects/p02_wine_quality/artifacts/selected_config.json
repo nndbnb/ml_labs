@@ -1,0 +1,32 @@
+{
+  "family": "RandomForest",
+  "hyperparameters": {
+    "max_depth": null,
+    "min_samples_leaf": 1
+  },
+  "fixed_parameters": {
+    "seed": 42,
+    "forest_n_estimators": 200,
+    "forest_max_features": 0.8,
+    "forest_n_jobs": 1
+  },
+  "feature_variant": "all_features",
+  "features": [
+    "fixed acidity",
+    "volatile acidity",
+    "citric acid",
+    "residual sugar",
+    "chlorides",
+    "free sulfur dioxide",
+    "total sulfur dioxide",
+    "density",
+    "pH",
+    "sulphates",
+    "alcohol"
+  ],
+  "metric": "MAE",
+  "data_sha256": "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+  "split_file": "split_indices.csv",
+  "selection_rule": "minimum validation MAE; test excluded from selection",
+  "refit_train_plus_validation": false
+}

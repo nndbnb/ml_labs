@@ -1,0 +1,158 @@
+{
+  "python": "3.12.16",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "data": {
+    "rows": 1599,
+    "features": 11,
+    "groups": 1359,
+    "repeated_feature_rows": 240,
+    "conflicting_groups": 0,
+    "quality_counts": {
+      "3": 10,
+      "4": 53,
+      "5": 681,
+      "6": 638,
+      "7": 199,
+      "8": 18
+    }
+  },
+  "split": [
+    {
+      "Часть": "train",
+      "Строк": 953,
+      "Групп": 815,
+      "Доля строк": 0.5959974984365228
+    },
+    {
+      "Часть": "validation",
+      "Строк": 317,
+      "Групп": 272,
+      "Доля строк": 0.19824890556597874
+    },
+    {
+      "Часть": "test",
+      "Строк": 329,
+      "Групп": 272,
+      "Доля строк": 0.20575359599749843
+    }
+  ],
+  "comparison": [
+    {
+      "family": "RandomForest",
+      "params": "{\"max_depth\": null, \"min_samples_leaf\": 1}",
+      "train_MAE": 0.15098635886673661,
+      "validation_MAE": 0.5031545741324921,
+      "fit_seconds": 0.5800368420000268,
+      "validation_minus_train": 0.3521682152657555
+    },
+    {
+      "family": "Ridge",
+      "params": "{\"alpha\": 0.1}",
+      "train_MAE": 0.4990917739383709,
+      "validation_MAE": 0.5124142190702072,
+      "fit_seconds": 0.00269988399986687,
+      "validation_minus_train": 0.013322445131836336
+    },
+    {
+      "family": "Tree",
+      "params": "{\"max_depth\": 3, \"min_samples_leaf\": 5}",
+      "train_MAE": 0.48390412627267304,
+      "validation_MAE": 0.5606945366970999,
+      "fit_seconds": 0.002374321999923268,
+      "validation_minus_train": 0.07679041042442686
+    },
+    {
+      "family": "Baseline",
+      "params": "{\"strategy\": \"median\"}",
+      "train_MAE": 0.6736621196222455,
+      "validation_MAE": 0.6593059936908517,
+      "fit_seconds": 0.00047537699992972193,
+      "validation_minus_train": -0.014356125931393793
+    }
+  ],
+  "selected_family": "RandomForest",
+  "selected_params": {
+    "max_depth": null,
+    "min_samples_leaf": 1
+  },
+  "experiment": [
+    {
+      "variant": "all_features",
+      "n_features": 11,
+      "train_MAE": 0.15098635886673661,
+      "validation_MAE": 0.5031545741324921,
+      "fit_seconds": 0.5721731369999361
+    },
+    {
+      "variant": "without_alcohol",
+      "n_features": 10,
+      "train_MAE": 0.15530954879328435,
+      "validation_MAE": 0.5148580441640378,
+      "fit_seconds": 0.6023222210001222
+    }
+  ],
+  "alcohol_delta_MAE": 0.011703470031545704,
+  "final_variant": "all_features",
+  "errors_by_grade": [
+    {
+      "quality": 3,
+      "count": 4,
+      "MAE": 1.8175000000000001,
+      "mean_prediction": 4.8175,
+      "mean_signed_error": 1.8175000000000001
+    },
+    {
+      "quality": 4,
+      "count": 9,
+      "MAE": 1.1238888888888892,
+      "mean_prediction": 5.123888888888889,
+      "mean_signed_error": 1.1238888888888892
+    },
+    {
+      "quality": 5,
+      "count": 142,
+      "MAE": 0.41066901408450707,
+      "mean_prediction": 5.382218309859155,
+      "mean_signed_error": 0.3822183098591549
+    },
+    {
+      "quality": 6,
+      "count": 127,
+      "MAE": 0.4484251968503937,
+      "mean_prediction": 5.780078740157481,
+      "mean_signed_error": -0.21992125984251965
+    },
+    {
+      "quality": 7,
+      "count": 33,
+      "MAE": 0.7281818181818182,
+      "mean_prediction": 6.296969696969697,
+      "mean_signed_error": -0.703030303030303
+    },
+    {
+      "quality": 8,
+      "count": 2,
+      "MAE": 1.4099999999999997,
+      "mean_prediction": 6.59,
+      "mean_signed_error": -1.4099999999999997
+    }
+  ],
+  "test": [
+    {
+      "model": "Baseline",
+      "validation_MAE": 0.6593059936908517,
+      "test_MAE": 0.6109422492401215
+    },
+    {
+      "model": "RandomForest: all_features",
+      "validation_MAE": 0.5031545741324921,
+      "test_MAE": 0.5051823708206687
+    }
+  ]
+}
