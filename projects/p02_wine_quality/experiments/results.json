@@ -1,0 +1,22 @@
+{
+  "cv_winner": "class_RF_leaf3_median",
+  "final": "class_RF_leaf3_median",
+  "valid_reference": 0.5031545741324921,
+  "valid_winner": 0.4384858044164038,
+  "valid_final_without_alcohol": 0.4637223974763407,
+  "test_reference": {
+    "MAE": 0.5051823708206687,
+    "within_half": 0.5562310030395137,
+    "within_one": 0.8875379939209727
+  },
+  "test_final": {
+    "MAE": 0.47112462006079026,
+    "within_half": 0.5531914893617021,
+    "within_one": 0.9787234042553191
+  },
+  "paired_test_gain_ci95": [
+    -0.005136514672036821,
+    0.07297802696215239
+  ],
+  "seed": 42
+}
