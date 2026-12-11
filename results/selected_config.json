@@ -1,5 +1,5 @@
 {
-  "model": "boost_derived",
+  "model": "boost_pruned",
   "seed": 42,
   "features": [
     "rows_million",
@@ -30,19 +30,20 @@
     "submit_hour"
   ],
   "derived_features": true,
+  "mean_rmsle_three_splits": 0.13385456726253928,
   "parameters": {
     "categorical_features": "from_dtype",
     "early_stopping": "auto",
     "interaction_cst": null,
     "l2_regularization": 0.1,
-    "learning_rate": 0.055,
+    "learning_rate": 0.04,
     "loss": "squared_error",
     "max_bins": 255,
     "max_depth": null,
     "max_features": 1.0,
-    "max_iter": 350,
-    "max_leaf_nodes": 25,
-    "min_samples_leaf": 20,
+    "max_iter": 600,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 15,
     "monotonic_cst": null,
     "n_iter_no_change": 10,
     "quantile": null,
@@ -53,5 +54,5 @@
     "verbose": 0,
     "warm_start": false
   },
-  "local_rmsle": 0.14269821623878728
+  "local_rmsle": 0.13584077236235356
 }
