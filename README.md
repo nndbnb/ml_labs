@@ -16,8 +16,10 @@
 | `optional_experiments.py`, `requirements-experiments.txt` | Код и дополнительные зависимости для повторения отдельных опытов. |
 | `results/selected_config.json` | Параметры, seed, набор полей, локальная ошибка выбранной модели. |
 | `results/submission.csv` | Готовый ответ с колонками `id,target` для 2 400 заданий. |
+| `data/train.csv`, `data/test.csv`, `data/sample_submission.csv` | Исходные файлы соревнования, добавленные в эту ветку. |
+| `results/validation_errors.csv` | Ошибки выбранной модели на проверочной выборке. |
 
-Исходные CSV находятся на Kaggle. Их нужно скачать и распаковать без изменений в `data/` корня репозитория; архив с данными в Git не включён. Ноутбук также ищет их в `/kaggle/input/mephi-ml-1-2026/`. Создаваемый при запуске `results/validation_errors.csv` содержит разбор ошибок по строкам проверки и в Git не включён.
+Исходные CSV взяты из Kaggle и уже лежат в `data/` этой ветки. Ноутбук также умеет читать их из `/kaggle/input/mephi-ml-1-2026/`. Файл `results/validation_errors.csv` содержит разбор ошибок по строкам проверки и включён в ветку.
 
 ## Как запустить
 
@@ -29,7 +31,7 @@ python -m pip install jupyterlab
 jupyter lab solution.ipynb
 ```
 
-Распакуйте `train.csv`, `test.csv`, `sample_submission.csv` в `data/` этой папки и выполните все ячейки сверху вниз. Последняя ячейка перезаписывает `results/submission.csv`. В Kaggle прикрепите данные соревнования, затем запускайте ноутбук как Kaggle Notebook. Отправлять нужно только `submission.csv`.
+В этой ветке файлы `train.csv`, `test.csv`, `sample_submission.csv` уже находятся в `data/`. Выполните все ячейки сверху вниз. Последняя ячейка перезаписывает `results/submission.csv`. В Kaggle прикрепите данные соревнования, затем запускайте ноутбук как Kaggle Notebook. Отправлять нужно только `submission.csv`.
 
 Проверенный запуск: Python 3.12.16, NumPy 2.3.5, pandas 2.2.3, scikit-learn 1.8.0. В других поддерживаемых версиях воспроизводимость чисел с точностью до последнего знака не гарантируется.
 
